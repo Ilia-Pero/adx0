@@ -14,7 +14,7 @@
     "build": "npm run lint && npm run types && npm test && npm run bundle"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "oxlint": "^1.95.0",
     "typescript": "^7.0.2"
